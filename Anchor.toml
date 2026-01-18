@@ -7,7 +7,7 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-test_helloworld = "8eEz2eesf3PeGZe54TebKq4xqeMMVX9kfffmtcHCYVka"
+test_helloworld = "8jsZ1R9PJahre1fZECTnqeM36v8Mxhe2awGg1DfKRSq9"
 
 [registry]
 url = "https://api.apr.dev"
